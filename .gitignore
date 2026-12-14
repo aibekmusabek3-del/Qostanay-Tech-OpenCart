@@ -1,0 +1,9 @@
+config.php
+admin/config.php
+.env
+*.sql
+*.log
+*.zip
+system/storage/
+image/cache/
+image/catalog/qostanay-tech/
